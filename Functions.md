@@ -12,6 +12,7 @@
       * [COS](#cos)
       * [TAN](#tan)
     * Other
+      * [LOG](#log)
       * [ROUND](#round)
       * [FLOOR](#floor)
       * [CEIL](#ceil)
@@ -115,6 +116,23 @@ Rounds a number up.
 => 1
 (CEIL 2.3)
 => 2
+```
+# LOG
+```Lisp
+(LOG N BASE)
+```
+Return the logarithm of N to the base, BASE. If the base is not given a natural logarithm (base e) is used.  
+Note: As of right now if now arguments are given this function will be ignored. This will change in the future!
+### Example
+```Lisp
+(LOG 10 10)
+=> 1
+(LOG 100 10)
+=> 2
+(LOG 10)
+=> 2.302585092994046
+(LOG 5)
+=> 1.6094379124341003
 ```
 # RAND
 ```Lisp
