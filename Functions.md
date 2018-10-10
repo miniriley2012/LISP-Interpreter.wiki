@@ -3,31 +3,31 @@
 ## Table of Contents
   * Mathematical
     * Arithmetic
-      * [ADD](#ADD)
-      * [SUB](#SUB)
-      * [MUL](#MUL)
-      * [DIV](#DIV)
-      * [MOD](#MOD)
+      * [ADD](#add)
+      * [SUB](#sub)
+      * [MUL](#mul)
+      * [DIV](#div)
+      * [MOD](#mod)
     * Trigonometric
-      * [HYPOT](#HYPOT)
-      * [SIN](#SIN)
-      * [COS](#COS)
-      * [TAN](#TAN)
+      * [HYPOT](#hypot)
+      * [SIN](#sin)
+      * [COS](#cos)
+      * [TAN](#tan)
     * Other
-      * [ROUND](#ROUND)
-      * [FLOOR](#FLOOR)
-      * [CEIL](#CEIL)
-      * [RAND](#RAND)
+      * [ROUND](#round)
+      * [FLOOR](#floor)
+      * [CEIL](#ceil)
+      * [RAND](#rand)
   * Logical (Unimplemented)
-    * [AND](#AND)
-    * [OR](#OR)
-    * [NOT](#NOT)
-    * [XOR](#XOR)
-  * Input/Output
-    * [PRINT](#PRINT)
-    * [READ](#READ) (Experimental)
+    * [AND](#and)
+    * [OR](#or)
+    * [NOT](#not)
+    * [XOR](#xor)
   * Variables
-    * [SET](#SET)
+    * [SET](#set)
+  * Input/Output
+    * [PRINT](#print)
+    * [READ](#read) (Experimental)
 
 # ADD
 ```Lisp
@@ -61,6 +61,7 @@ multiplies all following numbers and variables
 ```
 # DIV
 ```Lisp
+(DIV n1 n2 n3...)
 ```
 Finds the quotient of all following numbers and variables
 ### Example
@@ -137,6 +138,20 @@ Without any arguments RAND returns a random number between 0 and 1. If there is 
 # OR
 # NOT
 # XOR
+# SET
+```Lisp
+(SET NAME VALUE)
+```
+Sets a variable, NAME, to the value, VALUE.
+### Example
+```Lisp
+(SET my_variable 10)
+(ADD 20 my_variable)
+=> 30
+(SET my_variable 5)
+(ADD my_variable 50)
+=>55
+```
 # PRINT
 ```Lisp
 (PRINT n...)
