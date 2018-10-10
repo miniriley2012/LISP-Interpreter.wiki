@@ -1,4 +1,3 @@
-# Constants and Settings
 This is a place holder. Please help out by formatting this!
 
 ## Constants
