@@ -1,5 +1,3 @@
-# Functions
-
 ## Table of Contents
   * Mathematical
     * Arithmetic
